@@ -1,5 +1,6 @@
 # LLM Engineering: Master AI, Large Language Models & Agents <br>
-<img width="1074" height="627" alt="image" src="assets/core.jpg" /> <br>
+<img width="1074" height="627" alt="image" src="<img width="1314" height="741" alt="image" src="https://github.com/user-attachments/assets/6a4de4b4-8608-4ab2-a62e-367bb0b43a72" />
+" /> <br>
 
 
 **Course source:** [Udemy - LLM Engineering: Master AI, Large Language Models & Agents](https://www.udemy.com/course/llm-engineering-master-ai-and-large-language-models/)
